@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0">
+	<title>【徹・夏至病】6_20 逃げ水駆け足</title>
+<style>
+*{margin:0;padding: 0;font-size: 14px;font-family : 'メイリオ',Meiryo,Osaka,'ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro','ＭＳ Ｐゴシック','MS PGothic',sans-serif;}
+body{width: 100%;margin: 0;padding: 0;background-color: #f7f7f7;position: relative;}
+a{color: #666666;}
+a:hover{color: #CD0000;}
+h1{font-size: 21px;color: #666666;margin: 0px;padding: 0px;border-bottom: 1px solid #CCCCCC;}
+h2{font-size: 16px;color: #666666;margin: 5px;padding: 50px 0 0 0;border-bottom: 1px dotted #CCCCCC;}
+label{transition: all 0.2s;}
+#toggle{display: none;}
+#label_toggle{display: block;width: 100px;text-align: center;padding: 0;border: 2px solid #CD0000;background-color: #FFFFFF;color: #CD0000;border-radius: 15px;position: fixed;top: 10px;right: 10px;z-index: 1005;}
+#label_toggle:hover{background-color:#CD0000;color:#FFFFFF;}
+header{display: block;width: 0px;height: 100%;position: fixed;background-color: #FFFFFF;border-left: 1px solid #CCCCCC;z-index: 2;top: 0;right: 0;overflow-y: auto;overflow-x: hidden;transition: all 0.2s;padding: 50px 0 0 0;box-sizing: border-box;}
+#toggle:checked + header{width: 200px;}
+header label{display: block;width: 180px;margin:0 5px;padding: 5px;border-bottom: 1px dotted #EFEFEF;}
+header label input[type="checkbox"]{margin-right: 5px;}
+label:hover{cursor:pointer;background-color: #EFEFEF;}
+.wrapper{display: block;width: calc(100% - 30px);max-width: 1100px;padding: 30px 15px 100px 15px;margin: 0 AUTO;overflow: hidden;position: relative;background-color: #FFFFFF;}
+/* ログ部分 */
+dl{display: block;margin: 0;padding: 3px;box-sizing: border-box;}
+dl::after{display: block;content: "";clear: both;}
+dt{display: block;font-size: 0.8em;font-weight: bold;float: left;width: 100px;margin: 0;padding: 5px 5px;text-align: right;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+dd{display: block;width: calc(100% - 120px);margin: 0;padding: 2px;float: right;line-height: 1.8em;}
+.zatsudan{width: 95%;margin: 0 0 0 AUTO;background:#f7f7f7;border-left:1px solid #CCCCCC;}
+.other{background-color:#fff7ef;}
+.secret{width: 98%;margin: 0 0 0 AUTO;border-left:3px solid #CCCCCC;}
+.group{background:#f9f9f9;border-left:1px solid #CCCCCC;}
+@media (max-width:480px){
+  dt{display: inline-block;float: none;width: calc(100% - 6px);margin: 0;padding: 3px 0 0 3px;text-align: left;}
+  dd{display: inline-block;width: calc(100% - 6px);padding: 3px;float: none;}
+}
+</style>
+<style>
+.tab_0{background-color:#ffdfea;border-color:#E91E63;}
+.tab_0.selected{display: none;}
+.tab_1{background-color:#ebf7ff;border-color:#63b7ff;}
+.tab_1.selected{display: none;}
+
+</style>
+</head>
+<body>
+<label for="toggle" id="label_toggle">表示/非表示</label>
+<input type="checkbox" name="toggle" id="toggle">
+<header>
+<label>▽ 非表示にするタブ</label>
+<label for="main"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="main">メイン</label>
+<label for="zatsudan"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="zatsudan">雑談</label>
+<label for="tab_0"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="tab_0">天界</label><label for="tab_1"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="tab_1">成長</label>
+</header>
+<div class="wrapper">
+<h1>【徹・夏至病】6_20 逃げ水駆け足</h1>
+<h2 id="day1">【徹・夏至病】6_20 逃げ水駆け足</h2>
+<dl style="color:#616161" class="zatsudan"><dt>▼</dt><dd>    【お知らせ】<br>・ハウスルール等を画面上に表示しております。開始前にご一読ください。<br><br>・本卓はKPレス対応シナリオのため、一部の場面でPCの行動が制限されることがあります。（提示される選択肢より行動を決めてもらう等）<br><br>・ダイス結果や選択によりルートが分岐されます。いつもよりもKPへのゴネが効かないシナリオであることをご了承ください。<br><br>・これは全4話のキャンペーンシナリオの3話目です。<br>　最後まで遊ばないと何もわかりません。<br>   </dd></dl>
+<dl style="color:#616161" class="zatsudan"><dt>▼</dt><dd>    【駒について】<br>2話の部屋よりコピーし画面上に配置しております。<br>駒（顔だけの方）を右クリックし、「自分の駒にする」を選択して回収してください。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    間違ってメインタブで呟いてたので再投稿………！！！もしお部屋開いてたら入りなおしてください😭😭😭   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    お？お疲れ様です！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    入りなおしましたー！本日もよろしくお願いいたします！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ありがとう～～～！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ついに3話！おりかえしだねえ～   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ドキドキ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    今日はね　またちょっとちょっと毛色が違うかも   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    たくさんお話してくれると嬉しいです～！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ひょー緊張する！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    かしこまりました！本日も頑張ります！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    はいはいはい！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    逃げ水駆け足だって　また走るのかねえ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    俊足履いてくるわ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ふｗｗ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    きぱ便所　21時スタートします！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    了解でーす！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    よしよしよし　戻り   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    おかえりんごー   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    いえ～～い   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    今回からロストの可能性があるよ！！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ！？   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あ、まじ？？？   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    YES　といっても　可能性は低いとは思うのですが………   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    注意深く　でも自分らしく進めていきましょうね～   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    そうなったらその時なので　ね   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    はい！一層気合をいれていきまっす！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    は～～～い！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    21時だ！！！ごじゅんびよろし？   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    よろしよろし   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    よろしくお願いいたします！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    よし！！！折り返し！！！！生き残って最終話まで行こう！！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    がんばるでーーーー   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    はじめまあ～～～～～～す！！！   </dd></dl>
+<dl style="color:#616161" class="zatsudan"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="zatsudan"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>親戚の家に泊まることになった。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>この村は、なんとなく、おかしい気がする。<br><br>理由は沢山ある。<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>それをひとつずつ、振り返っていこうと思う。<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    **********************************<br><br><br><br>「夏に至る病」<br><br><br><br><br>　みっつめ<br><br>　　　　　逃げ水駆け足<br><br><br><br>　作：稀彦 様<br><br><br><br>**********************************   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたはこの6月、ほとんどを親戚の家で過ごすことになっていた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    理由はなんでもいい。<br>未成年であれば両親の仕事の都合であるだろうし、成人しているのであれば、住んでいるアパートが全焼したのかもしれない。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>いやはや全く、世の中、何が起こるかわからないものだから。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    日付で言うならば、6月1日から、6月22日まで。そこそこの期間だ。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたを受け入れたのは、叔父だった。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    叔父はのどかな土地――言葉を選ばずに言うとクソ田舎――に平屋の一軒家を建て、そこで独り住んでいる。<br><br>その一室を、あなたは6月の大半間借りしていた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    叔父は言う。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「この村、ちょっと変わってるからさ。馴染むまで時間かかるかもね」<br><br>「あ、だから、ここにいる間に馴染めきれないかも」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「無理だな、って思ったら、すぐに逃げるんだよ。」<br><br>「他人の家にまでは入ってこないからさ」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたはそんな話を聞き流しつつ。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    今日も、梅雨のわりに晴れている空を、縁側から見上げていた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>今日は、6月20日。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    昨日と一昨日、6月18日と19日はひどい目にあった。<br>今日こそ平和に過ごしたい。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    そんなことを考えながら………<br><br>性懲りもなく、あなたは叔父の家を出て散歩をしていた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    普通なら家でおとなしくしているのだろうが、ここは田舎。<br>電波はギリギリ通っているらしいが、場所によるそうで。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたはこの村に来てから、電波ガチャに成功した試しはない。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>まあ、つまるところ。<br><br>暇なのであった。<br><br>/   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「はあーーーー。今日もつながらん。なんで？？令和やぞ？今、令和やぞ？」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「もう、なにしたらいいのよ・・・。人は自由を持て余す生き物・・・」   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ふけえ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    （深くはない）   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    哲学よ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    （何も考えてない）   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    何度見つめても、相も変わらず電波表示は1本と圏外の表示を行ったり来たりするのみ。<br><br>分かり切ったことだと思っていても、どこか期待をして画面右上を確認するのは、これで何度目だろうか。<br>現代人のインターネット依存とは恐ろしいものだ。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    まあ、ここの滞在期間もあと3日足らずだ。<br><br>最後まで自然に身を委ねて、心身のリフレッシュを図ろう。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    家から出れば最低限の刺激はあった。<br><br>あなたはじりじりとアスファルトを熱する日差しに汗をたらしながら、歩みを進める。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「しかし、あっついわなぁ・・。クソ田舎ってどこも避暑地ってわけじゃないのか・・。あーーーあっちーーーー！！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>なぜ、アスファルトなのかは、<br>あなたが一番わかっているだろう。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>森はもう、懲り懲りなのだった。<br><br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    本当に懲り懲り   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    しばらく歩いていると、一人の少年が道のど真ん中に立っているところに出くわした。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は目の上に手をやり、帽子のつばのような役割を担わせながら、道の先を見ていた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    □<br>　▶ 話しかける<br>　▶ 話しかけない   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    （？子供？？？なんか見てる？）   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「おーい、少年！こんにちは。」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「…………わ、びっくりした」あなたを振り返り見上げながら   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「めんごめんご。今日もあっついね。」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「うん…………そうだね、ねえお兄さん」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「ん？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年はあなたに気が付くと、道の先を指さした。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「…あれ、何？」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・あれ？なになに？なんかあんの？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>少年が見る先には、水たまりがあった。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あれは逃げ水と呼ばれる、夏の風物詩だ。<br>簡単に言えば蜃気楼の一種である。<br><br>逃げ水には追い付けない。蜃気楼だから。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「僕、あれをずっと追いかけているんだけど。まだ追いつけないんだ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年が逃げ水を見ながら言う。   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    徹、逃げ水、しらんくない？   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「さっきより近づけたから、きっと、もうすぐ追いつけると思うんだけど」<br><br>「ねえ、あれ、何か知ってる？」<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「おっかけてんの？この暑い中。体力あるなぁ、少年。」   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    しってて　頼む　しってます   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「あー、水たまりみたいなやつじゃん？なんだっけ、か・・・・えーっと、なんか蜃気楼的なやつで、こう、見えてるけど、そこには無い、みてーな・・」   </dd></dl>
+<dl style="color:#e91e63" class="main"><dt>KP</dt><dd>       </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「なんかそんな感じのやつよ」   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    かろうじて、知っている、感   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「ええ？しん、きろう………？砂漠とかにあるものだよね」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「そこにあるけど、実はそこにないもの……」   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    中の人と一緒だね！！   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「お！少年、詳しいな！！そうそう、砂漠にあるやつ。」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「えへへ………ありがとう。でもお兄さん、そんなことないはずだよ」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は首を傾げながら口を開く。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「んえ？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「だって、さっきはもっとずっと奥にあったのに、ちょっとずつ近づけてるんだ」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「だから、追いつけるとおもって………ずっと追いかけてるの」/   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・えー、本当かよ？まじで？どんくらい追っかけてんの？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「うーん、どれぐらいかな。３０ふんぐらい？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「…………おにいさん、信じてないでしょ！」<br><br>「絶対近づけたんだよ、うそじゃないもん！」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「あー、いやいや、んー。信じてる半分と熱中症を疑っている半分、って感じだわ。嘘ついてる、とは思ってないよ。」   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    近くに日陰ある？   </dd></dl>
+<dl style="color:#616161" class="zatsudan"><dt>▼</dt><dd>    見当たらないですね、開けた場所にある一本道です   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ぐぬ、了解   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「ぼく、熱中症なんかじゃないよ、元気だもん」<br><br>「ねえ、本当なんだ！おねがい、お兄さんも一緒に追いかけてよ」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    □<br>　▶ 断る<br>　▶ 了承する   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「わかった、わかったって。とりあえず、おにーさんの影にはいって、深呼吸しな。そっから、考えよーぜ。」   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    え？恋？   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・すこし、汗ひいたか？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    言われるがまましぶしぶ影の中にいた<br>「………早くいかないと、もっと遠くに逃げちゃうのに」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「はぁ・・・・で、少年。」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「なあに」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「分かってんのか？あれに追いつく方法はよー（ワクワク）」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「………わかんない！」<br><br>「でもね、ずっと追いかけてたら、どんどん近くなってきたの」<br>「だから、追いかけ続けてたらたどり着けるよ！きっと」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・なるほど、無限体力戦法・・・。ふーむ。」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「おっし、ずっとは無理だが。行けるところまでは、その無限体力戦法でいくか！！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ぱっと笑顔になる   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「本当？やったあ！」<br><br>「じゃあ行こう、お兄さん！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたはその誘いにのった。<br>少年は嬉しそうにあなたの手を取りぐいぐいと引く。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「OK！！少年！！」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「っととと、はしゃぐなはしゃぐな、おにーさん、こう見えて体力マジでないから」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「はやくはやく！」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「わーったって、、転ぶって、んもう！このせっかちさんめ！！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    何分歩いただろうか。<br>だいたい5分くらいだろう。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「うん、やっぱりちょっとずつ近づいてきてる！」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は水に近づいている、と言う。<br>そんな気もするし、勘違いのような気もする。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたは、少年と並んで歩き続ける。/   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「そうかぁ、、近づいてるか・・・・。（そうかなあ）少年はいつもこんな遊びをしてんの？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「ええー、本当だよ、さっきより近いのに……わからない？」<br><br>「うーん……僕とお兄さんとだと、身長が違うからなのかなあ」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「あれを見つけるのは、はじめて。住んでるとこではなかなか見ないから」<br><br>「僕、おばあちゃんの家に泊まりにここにきたから。」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「あ、そうなの？俺と一緒じゃん。俺もおじさん家に泊まりにきてんのよ。」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「てっきりここら辺の子かと、思ったわー」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「そうなんだ、お兄さんもこの村の人じゃないんだね。僕といっしょだ」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「おにいさんは、何年生？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「僕よりずっと大きいね…………いいなあ」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「おにいさんは高校生だぜー。はは、少年も大きくなるって！だいじょぶだいじょぶ！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「………」む、とした顔で頭何個分も上の方にある顔を見つめる   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「いいなあ、ずるい～」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    そう諭されたことにやはり釈然としない気持ちがあるのか、少年は少し頬を膨らませていた。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「っぷ。ムッとすんなよー。うりうり」少年のほっぺを撫でくり回す   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「！…やだ！やめてよ！」ぷん   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「っふ、ごめんごめん。悪かった。ごめんなさい。・・どれ、お詫びに（しゃがむ）・・・のりな、俺の肩にな」<br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「………え？いいの？」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「おうよ。ほら、気を付けて・・そうそう、足はこっち・・・」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「わ、わわ………！」ぐい、と高くなる視界に頭にしがみつく   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「どっこいしょーーー。どうよーーーー、遠くまで見えるか？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「わ、あー…………」<br><br>「すごい、すごい…！すごく遠くまでよく見える！」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「はは、それはようござんした。どれ、水たまりを捕まえにいきますか、、ちゃんと見といてくれよ？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「うん！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    歩く、歩く。<br><br>ただひたすら、あの幻を追って。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「………ねえ」<br><br>「お兄さんは、どうしてこの村に来たの？おじさんのところに、遊びに？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    頭上から問いかけられる。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「んー？まあ、そんな感じー。少年は？夏休みか？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「僕は…………」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「………僕んち。お母さんとお父さんが、喧嘩しちゃって。」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「僕、家にいちゃいけないんだって。だからここに来たの」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・あ、あらぁ。それは、なんとも・・・。いつ帰るんだ？決まってる？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    そう問いかけたとき、あなたの頭にしがみつく手の力が強くなったのを感じた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「…………おばあちゃんにね、」<br>「どっちにもついていきたくなかったら、ずっとここにいていいって言われたんだ。」<br><br>「それって、どういう意味なんだろう」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    その言葉たちは、あなたに正解を求めて聞いている、というわけではなく、ただ、吐き出したいだけのように思えた。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・そうか、、うーん、おにーさんには、難しいわ。」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「ま、自分の気持ちをよくよくよーく、考えてから、おばあちゃんとお話ししな」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「…………うん。ありがとう、お兄さん」<br><br>「そろそろ降りる！自分の足で追いかけたいんだ、下ろして」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「へいへーい、どれ、落ちんなよ。・・・・っしょっと。」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「よい、しょ………ありがとう」<br><br>あなたの肩から降りたその子は、また前を向いて歩き始める。<br>そうして、唐突にこんな話を始めた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「ねえ、お兄さん」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「おばあちゃんが教えてくれたことなんだけど」<br><br>「地鏡………って、知ってる？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ＜知識＞   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    CCB&lt;=65 【知識】 (1D100&lt;=65) ＞ 68 ＞ 失敗  </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    おしいね～～～   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あーん   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    しょんぼりんこ   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    知らない単語だ。いったいなんだろうか。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「なんて？？鏡？？？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「地鏡。ちかがみ。」<br><br>「おばあちゃんはね、地面に鏡ができることって言ってた」<br>「………だから僕、きっとあれのことだと思って」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は、今まさに追いかけているあの蜃気楼を指さす。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「ほー、鏡ね。たしかに、それっぽいな、少年賢いじゃんか」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は、あなたの言葉にゆるく微笑む。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「………鏡は、踏んじゃいけないんだって。」<br><br><br>「だから追いついちゃダメって」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「どうしてか知ってる？」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ＜知識＞または＜オカルト＞   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    CCB&lt;=65 【知識】 (1D100&lt;=65) ＞ 10 ＞ スペシャル  </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    いえーい   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ある地域では「特定の日に鏡に入りたいと念じると鏡の中の世界に閉じ込められてしまう」という伝承がある。<br>それと同じで、鏡を踏むと中に入ってしまうと考えているのでは？と予想がついた。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・それは、あれですか？鏡の中に、入っちゃうぜ的な？閉じ込められちゃうぜ的な？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    こくり、少年は頷いた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「そっか、お兄さんも知ってたんだ。」<br><br>「あのね、」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「11月11日に鏡に映りながら念じると、鏡の中に入っちゃうんだって」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「お兄さん、どうして11月11日なんだと思う？」/   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「ふーーーー。」（しゃがんで少年の両肩をつかむ）   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「少年、いいですか？おにーさんは、イケメンで背も高く、優しいイケメンですが、そーゆー、怖い話は、とんでもなく苦手なのですよ。」   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    草   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「と、いうわけで。まずは手をつないでください！！」手を差し出して、曇りない眼で見つめる   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「………まだ答え、もらってないけど」手を握られる   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ここ最近の経験がうっすらトラウマになりつつある徹   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ＾＾   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「ありがとう！！心優しきイケメンの少年よ！！」ぎゅっと握る   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・そして、なんにもわからん！し、考えようとも、思わない！！！ごめんな！！！！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「そう…………しらないなら、僕が教えてあげるね」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「日本記念日協会ってあるでしょ？今日は何の日、を、登録してるところ」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「そこにね、東京都鏡商工業協同組合っていうところが、11月11日を”鏡の日”って登録申請したんだ。」<br><br>「それが通ったから、11月11日は鏡の日、ってなってる」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>少年は前を向いたまま話し続ける。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「どうして11月11日が鏡の日なのかっていうと、」<br><br>「月である11と日付である11は左右対称で、漢字で裏返しても同じになる鏡文字っていう理由からなんだ」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「でも、それじゃあ」<br><br>「鏡の日が出来てから、この伝承ができたのかなぁって、不思議に思って」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>少年は、前を向いたまま話し続ける。<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「鏡の日が登録された日はわからないけど、東京都鏡商工業協同組合が設立されたのは昭和19年の9月18日なんだ」<br><br>「そんな最近できた団体が登録した日付が、伝承と呼ばれるほどのものに関わってくるのって、おかしいよね」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「だから今日は何の日に登録されるよりも前に、11月11日は、鏡に関係深い日付とされていたんじゃないかな。昔、から」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>少年は、前を見ている。<br><br>いやに淡々と、豊富な知識をしゃべるものだ。<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・・・しょ、しょうねん？？おにーさん、怖い話はダメです、とお伝えしましたが？？？？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「まあ、それはいいんだ。鏡の中に入る話をしたいから、今は」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「なにもよくないが？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「怪談話にもある合わせ鏡も、鏡の中に入っちゃうって話だよね。」<br><br>「結構鏡の中に入るっていう話はメジャーなんだろうな」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「少年、おにーさんのこと無視しないで」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>急に。<br><br>少年が、足を止めた。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「じゃあ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「その鏡の世界には、何がいると思う？」<br><br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    こえーよ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    こわいよね   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    少年は、ジャンプ漫画の話しかしちゃいけねーの。法律で決まってから   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗ   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・・・(´;ω;｀)」   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    泣いちゃった   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    これ、こあい   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「っず・・・・。少年、もしかして、おにーさんの事、きらい？？ぐず」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>少年は、何も答えない。<br><br>ただ、真っ直ぐ。前を見ていた。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「じょうね゛ん・・・・」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>何を考えているか分からない瞳で、彼はこう続けた。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「お兄さんが答えてくれないなら、もう言っちゃうね」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「………僕はね、」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「神様がいると思う」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は前を向いている。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>逃げていく水、否。<br><br>地にある鏡を見ている。<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    おん？？？   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あっちゃあ   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「お兄さん、」<br><br>「禁足地……って、知ってる？」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「き？きんそくち？？って、え？あの？？」   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    不穏すぎる   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「そう」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「禁足地は、その字の通り、足を踏み入れてはいけない場所。」<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    どうして？？肩車してたのしかったのでは？？？   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「理由はいろいろあるけど、多くの場合、神様がいるから」<br><br><br>「神様の怒りに触れるから」   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ごめんね　少年、動きます   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あーーーー   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・・」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「だからね。僕、思ったんだ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「ねえ、」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「足を踏み入れてはいけない。と」<br><br>「足で踏んではいけない。って」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「同じじゃない？」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年がようやく、あなたを見た。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「しょ、しょうね・・ん・・・」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「僕は、そう思った。だから、」<br><br>「あれの中には、神様がいるんだよ。きっと」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「お兄さん、」<br><br>「さっき、言ってたよね」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「『自分の気持ちを、よく考えろ』……って」<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    言ってない気がしてきた   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    いってないな、うん   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    言ってたよ♡   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・・い、いったかもだけど・・」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「僕ね、ちゃんと考えたんだ」<br><br>「考えて、考えて」<br><br><br>「そうして、決めたんだ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「僕は、」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「僕は……神様に会うんだ！」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年はそういうと、突然駆け出した。<br>あなたの手をつかんで。<br>すごい力で手を引かれ、あなたの足は、自然と一緒に動き出す。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ＜目星＞   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ばあちゃんと話し合えっていっただろ！！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ＾＾   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「っちょ、うえっ！？！？」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    CCB&lt;=65 【目星】 (1D100&lt;=65) ＞ 73 ＞ 失敗  </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    えーん   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたはわけもわからないまま、少年の後頭部を追いかける。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ただ、ひとつだけわかることは。<br><br>この少年は、どこか、おかしい。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「はは、はは！！あはは！！」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「鏡の中に入るんだ、それで、僕は、神様に会うんだ！」<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「ちょちょちょ、、、しょうねっん！？！？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「ねえお兄さん、一緒に行こうよ！一緒に会おうよ！神様に！」<br><br>「それで僕の分もお願いしてよ！！」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年が走る。<br>あなたも、走る。<br><br>前を見る。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>水たまりに、近づいている。<br><br><br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あひょーーーーーー   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>そんなことはあり得ないのに。<br><br>だってあれは………蜃気楼だから。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    0/1D2の正気度を失う。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    1d100&lt;=68 【正気度ロール】 (1D100&lt;=68) ＞ 91 ＞ 失敗  </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    こわいねえ   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    1D2 (1D2) ＞ 2  </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    びっくりしたね…………   </dd></dl>
+<dl style="color:#616161" class="main"><dt>system</dt><dd>    [ 藤武　徹  ] SAN : 68 → 66   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    やめてくれよおお！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    お願いってなによおお！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    なんだろう♡   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「しょ、っはあ、おい、しょう、ねんっ、ちょっ、ちょっと、タンマ、ストップ、っおいって！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ぐいぐいと手を引く少年は止まらない。<br><br>目は血走り、ハアハアと息を荒くし、<br>しゃべりながら走っているせいで口の端からよだれをたらし。   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    😱   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「ほら！ほら！」<br><br>「やっぱり追いつけるんだ！」<br><br>「嘘だったんだ！」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「ほら！！！！」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>水たまりに到達したところで、<br><br>少年が、足を止めた。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    そこでやっと、あなたの手を離した。<br><br>少年は、ゆっくりと歩を進める。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>数歩先には、水たまりが＿＿<br><br>＿＿逃げ水が、地鏡が、ある。<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「はあ・・・はあ・・・っと、は、お、おいおいおい、まじ、っは、でぇ・・嘘じゃん・・」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「ほら、はは、追いつけたんだ。」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「踏んじゃいけない？そんなの、知らない」<br><br><br>「地面にあるものを踏んで何が悪い」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>少年が足を進める。<br>一歩、一歩。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ＜知識＞または＜オカルト＞   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    CCB&lt;=65 【知識】 (1D100&lt;=65) ＞ 100 ＞ 致命的失敗  </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    っべ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    草   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ふーーーーー   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    OK　OK　大丈夫です   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    す、すみません(;'∀')   </dd></dl>
+<dl style="color:#616161" class="group tab_1"><dt>▼</dt><dd>    知識　100F   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたはこんなことを思い出す。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>………禁忌の話があったが。<br><br>禁忌というなら、こんな禁忌もある。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>『鏡を表に向かって置くと気違になる』<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    逃げ水は、地鏡は、地面に表向きに置かれているのと同義だ。<br><br>＿＿＿ならば。<br><br>あれは、人を気違にする？   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    ぞく、と背筋が震える。<br>1/1D3の正気度を失う。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    SANチェック消費で…………   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    対応ありがとうございます・。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    1d100&lt;=66 【正気度ロール】 (1D100&lt;=66) ＞ 21 ＞ 成功  </dd></dl>
+<dl style="color:#616161" class="main"><dt>system</dt><dd>    [ 藤武　徹  ] SAN : 66 → 65   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「っ、おいって！！少年、ちょっと、待て！とまれ！！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>あなたの声を聞いてか、<br>少年がくるりと振り返った。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>あと一歩で水を踏む、そんなところで。<br><br>あなたに手を差し出した。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「こっちに来なよ。一緒に飛び込もうよ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年が、笑った。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>05_13</dt><dd>    <br><br><br>「一緒に神様に会いに行こう」<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    □<br>　▶ 一緒に行く<br>　▶ 断る   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    まって？？一緒に行くことある？？ここで？？？   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    ついてったらロストだよ   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・・。ごめん。少年、一緒には行けない。」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あなたは、その誘いに乗らなかった。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「ふうん」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は、なんでもないことのように呟く。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「…………でもさ、お兄さん」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「もう、気づいているんじゃないの」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「この村、おかしい、って」<br><br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    わあ   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は一歩、後ろに下がった。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「っ！？・・・って、おいっ！！！」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「おかしいのって、どこまでで、」<br><br>「誰までで、」<br><br><br>「いつまで、なんだろうね」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    水の淵を踏んでいるのに、水音はない。<br><br>あれはやはり、ただの水たまりではない。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「なあ、マジでいってんの？少年。本気なのかよ」<br>   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「な、なあ、やめようぜ？な？帰ろう、な？ほら、こっちにこいって、、」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>少年は、ゆるく首を横に振る。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>そうして、また一歩。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「ねえ、」<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    わ、あしあと   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「お兄さんは、いくつ変な体験をした？」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「僕はね、一昨日からここに来たんだけど、毎日変なことが起きるんだ。」<br><br>「だからこれでみっつめ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「この水を踏んで、みっつめ」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    「そっちは？」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・・・そ、それは、、いや、」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「・・・い、今のところ、ふ、二つ・・・。今、をいれたら、み、みっつになる・・けど・・」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「…………そっか」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>　また、一歩。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「……………ねえ、お兄さん」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「僕は、もうこの村から逃げるよ。」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「子供はね、」<br><br>「こうでもしないと、いたくない場所から逃げられないんだ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「子供だからね」<br><br><br>   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「な、なにいって・・・？」   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「お兄さんは、高校生………なんだっけ」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>「僕ほど、子供じゃないでしょ？」<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「逃げるときは、もっと、」<br><br><br>「僕より頭のいい方法で逃げてね」<br><br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    こわ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    高校生だけど、泣くってこれは   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>　　また、一歩。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    少年は。すべてをあきらめたような瞳で。<br><br>あなたに向かって微笑んで、こう告げた。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>「たくさんたくさん走るんだよ」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>少年はさらに一歩、下がった。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>彼の体が、まっすぐに落ちた。<br><br>逃げ水の中に。<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    わ   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    □<br>　▶ 覗き見る<br>　▶ 覗き見ない   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「おいっ！しょ、しょうねん！！！・・・・・う、うそだろ？？おち？落ちたのか？？？は？？」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    「おいおいおいおい、マジかよ・・・・これ、、え？？や、やばくない、、か？？？・・・か、帰らないと、つ、通報、、し、しないと・・」   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    近づかず、来た道をもどろうと振り返る   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    OK   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    帰るんだ。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    絶対に、何が何でも、帰るんだよ！！   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>あなたは水から、距離をとった。<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    帰らないと。<br><br>通報しなければいけないから。<br><br><br>……………そう思ったのは、ただの建前だ。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>たぶん、もう。<br>何もかも遅いのだろうと。<br><br>あなたは、本当は分かっていた。<br><br>   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    そう、建前である   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>「逃げるときは。たくさんたくさん走るんだよ」<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    その言葉を頭に思い浮かべながら、あなたは、足を動かした。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    来た道を引き返す。<br>まっすぐに。水がなかったほうへ足を動かす。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>………少年は、消えた。<br><br>きっと神に会った。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あの逃げ水の、地鏡の先にいる神に会って。<br>願いをかなえてもらえたのかはわからない。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>――否。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    あの少年の願いが「この村から逃げたい」だったのだとするならば。<br>あの鏡を踏んだ時点で叶ったも同然なのだろう。   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br>あの少年は、消えたのだ。<br><br>この世から。<br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    恐ろしい瞬間に立ち会った探索者は、1/1D4の正気度を失う。   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    1d100&lt;=65 【正気度ロール】 (1D100&lt;=65) ＞ 46 ＞ 成功  </dd></dl>
+<dl style="color:#616161" class="main"><dt>system</dt><dd>    [ 藤武　徹  ] SAN : 65 → 64   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>叔父の言葉を思い出す。<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>END4</dt><dd>    <br><br>「無理だな、って思ったら、すぐに逃げるんだよ」<br><br><br>「他人の家までには入ってこないからさ」<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br>ああ！<br><br>はやく、帰らないと。<br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    <br><br><br>…<br><br><br><br>   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    **********************************<br><br><br><br>「夏に至る病」3話<br>6/20：逃げ水駆け足<br><br><br>　　END4 「駆け足」<br><br><br><br>**********************************   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    **********************************<br><br><br>生還報酬　SAN+1D10<br><br><br>**********************************   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    モノローグ？がマジで心の声すぎる。シンクロ率100％。エヴァいつでもいけます   </dd></dl>
+<dl style="color:#616161" class="main"><dt>▼</dt><dd>    これは不可解な出来事のうちの一つだ。これだけで何かがわかるわけがない。<br><br>すべては「夏に至る病」にて完結する。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ということで！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    3話！！！無事生還にてエンドです！！！！おつかれさま！！！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    っはーーーーーーー   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ありがとうございました！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    はっはっはははは   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    違う怖さでしょ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    おつかれさまです。うん、こうなんか不安感を最大限煽られた   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    もう、今、泣きながら、まさおじの家に全力ダッシュしてる   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    なんか　士道を歩まなかった藤武徹　を一番感じた話だったな……   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    すごいよかった   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あーー！流石！！分かってくれてる！！一番気をつけた！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    捨てKPCと遊園地を一緒に通ってきたので、すごく違いを肌で感じました　拍手喝采   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    きゃー！うれぴっぴ！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    そして、遊園地。泣くから。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    あの湿り気とかネガティブさって根っこの部分のこういう性格から来てるんだなって思ったわ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ふ、ふふふ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    遊園地　たのしかったね♡   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    たのちかった、けど、、(´;ω;｀)   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    専門家じゃん。もう徹丸裸よ。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    いや、でも少年やばかった   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    こわいね～～～～～   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    めちゃ不穏。怖い。友達みたいな距離だったのに   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    急に温度感変わるよな　わたしも通った時めちゃくちゃめちゃくちゃ怖かった   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    一緒に公園とかで砂場で城とか作りたかった   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗｗ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ごめんぴ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    救われる道はね　ええ　ありませんね…確定ロストです   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    わーーー   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    めっちゃ、意思固そうだったもん   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    そうなの　絶対神様に会うマン………   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    どうして　こんなことになっちゃったんだろうね？？？？   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    なんか、勝手に「子供だから」ってセリフ、あの喧嘩してるっていう親御さんとかに、日常的に言われてきたのかなって、要らぬことまで考えてしまった   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    心臓、ぎゅってなる   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    うんうんうんうん　わかる～～～～！！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    心がこわれてしまったんだろうね　もう   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あーーーー   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    武士の徹はそこを強引に自立させようとするけど、IF徹はいけないんだよお   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    良くも悪くも軽いんだよな　コミュニケーションの質量が   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    そう！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あれ？一緒にIF徹作った？？？   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗｗｗ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    見抜いちゃった　ごめん♡   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    きゃっ！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    でも、本当にそうなので。RPめっちゃやりやすかった   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    流石。ありがとう   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    結構この子供にどこまで絡んでいくかはすごい個人差あるんだよね<br>今回は早々に怯えを感じ取ったのでそんなに深くお話してくれないだろうな～～と思ってほぼほぼ独壇場になった   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    うんうん   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    IF徹は、自分の人生観というか、考えとかが他人と同じになるとは思ってないんだよな   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    だから、あっさり。基本、自分が助かるっているか、大丈夫なら他人は関係ないしってスタンス   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    うんうん   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    感じ取っていただけて、大変うれしい。   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    作ったかいがある。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    これは私の主観なので違ったらすまん<br>親元を離れなかった世界……とはいえ、あんまり一緒に生活してないのかな？と思った　愛情がない、とかネグレクトされてるとかじゃなくて<br>自立している？達観している？　早熟している<br><br>お爺様のところにいた時みたいにめちゃくちゃ手にかけて育ててもらった感がないように見えた……   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    いや   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    やっぱ一緒に作ったでしょ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    その通りすぎる   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    爺とは、行事で会う程度。両親と一緒に暮らしてるけど、父の一番は国で母の一番は父、をずっと見てきて、そう育ってるから、大事にはされているけど、自分が両親の一番にはなれない、ということを知っている。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ( ;∀;)   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    という設定だったー！ちなみに、まさおじの所に来た理由も、両親水入らずで旅行する、ということで、俺はじゃあ遠慮しようかなって感じで、まさおじの所にきた   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    という設定にしている   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    人対人のコミュニケーションの希薄さ、やっぱり育った環境の愛情の深さに比例すると思っているので<br>親と一緒でもずっとべったりとかでもなくて、ある程度成長したらハウスキーパーさんを雇って家にいないことが多かったとか　そういう感じなのかなあ～と思った   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    いや、近いって。やっぱり、あの時、一緒に作ってたでしょ？ニュータイプのKPなんでしょ。知ってる。   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ｗｗｗｗｗｗｗｗｗ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    また見破ってしまったな………   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    つくづくIFでよかったと感じました　お爺様とのかけあいRPまたやろうね   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    やろやろ！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    絶対やろ！！武士徹もうずうずしてるから！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    あ、生存報酬まわしておきますー！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    いえ～～～い！よさげなもの探しとく！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    おねがい！成長ロールもするぜ   </dd></dl>
+<dl style="color:#8f8632" class="main"><dt>藤武　徹 </dt><dd>    1D10 (1D10) ＞ 7  </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    えらんちゅ   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    いえーい！！   </dd></dl>
+<dl style="color:#616161" class="main"><dt>system</dt><dd>    [ 藤武　徹  ] SAN : 64 → 71   </dd></dl>
+<dl style="color:#e91e63" class="group tab_1"><dt>KP</dt><dd>    成長ロール　今回は知識で成長しない数値なので………   </dd></dl>
+<dl style="color:#8f8632" class="group tab_1"><dt>藤武　徹 </dt><dd>    ふむふむ   </dd></dl>
+<dl style="color:#e91e63" class="group tab_1"><dt>KP</dt><dd>    Growthに書いていますが、「1d3のSAN回復」、もしくは「好きな技能の成長ロールチャレンジ」を行うことができます。   </dd></dl>
+<dl style="color:#e91e63" class="group tab_1"><dt>KP</dt><dd>    どっちでもいいよ   </dd></dl>
+<dl style="color:#8f8632" class="group tab_1"><dt>藤武　徹 </dt><dd>    最終日の事を考えて、SAN回復にします！   </dd></dl>
+<dl style="color:#e91e63" class="group tab_1"><dt>KP</dt><dd>    OK！   </dd></dl>
+<dl style="color:#8f8632" class="group tab_1"><dt>藤武　徹 </dt><dd>    1d3 (1D3) ＞ 2  </dd></dl>
+<dl style="color:#616161" class="main"><dt>system</dt><dd>    [ 藤武　徹  ] SAN : 71 → 73   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    よし！えらい   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    よし！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ということで　残りあと1話だ～～～～～～～～～～～！！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    わーーー！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    最終話ですねえ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    さて　生きるか死ぬか　君の運命や如何に！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ひゃーーー、緊張する！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ね　全然読めないな～～～～<br>でもまだどちらも可能性があります   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    わ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ＾＾   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    まだ、どちらも！？！？   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ((((；ﾟДﾟ))))ｶﾞｸｶﾞｸﾌﾞﾙﾌﾞﾙ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    生きるのも死ぬのも　最終話　何を選択するか次第ですね！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ひゃーーーー！！頑張ります！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    現在生死ともに50:50　さてどっちになるのか！！たのしみです   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    てなわけで　最終決戦！今週土曜、夜！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    是非とも、生き残りたい！！そして、まさおじとBBQするんだ！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    もしリスケしたい場合は遠慮なく申し出てください！！！   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    お前がBBQになるんだよ！！！！にはならないで　おねがい   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    はい！その際は、はやめにご連絡いたします！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    土曜日！！   </dd></dl>
+<dl style="color:#e91e63" class="group tab_0"><dt>KP</dt><dd>    そのおじさん悪いやつです   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    IF徹らしく、選択していきたいとおもいます<br>   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    がんばれ！！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    また同じくお部屋は後程ご案内します～～～！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    はい！ありがとうございます！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    先輩は応援しております   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    （死んだ人）   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    はい（大声）！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    え！？   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    まじかよ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    0陣先輩　死にました　無念   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    晴らしてください   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    うおおおお！！仇討ちじゃあ！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ぷお～～～～～～～～（角笛）   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    ぷおｗｗｗｗ   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ということで！笑っても泣いても次回がラスト！！！<br>頑張って夏至の先へ行きましょう！！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    はい！！よろしくお願いいたします！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    3話お疲れさまでした～～～～！ありがとうありがとう！！！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    こちらこそ、ありがとうございました！！   </dd></dl>
+<dl style="color:#e91e63" class="zatsudan"><dt>KP</dt><dd>    ゆっくり休んでね～～～～！おやすみ！   </dd></dl>
+<dl style="color:#8f8632" class="zatsudan"><dt>藤武　徹 </dt><dd>    平日の夜に、こちらこそありがと！！おやすみんみん！！   </dd></dl>
+
+</div>
+<footer></footer>
+
+<script>
+const Hide = (checkbox) => {
+  const elmntTarget = document.getElementsByClassName(checkbox.id)
+  for (let intCount = 0; intCount < elmntTarget.length; intCount++) {
+    const message = elmntTarget[intCount]
+    const contexts = message.className.split(' ')
+    let elmntChecked = checkbox.checked
+    contexts.forEach((context) => {
+      const contextCheckbox = document.getElementById(context)
+      if (contextCheckbox) {
+        elmntChecked &= contextCheckbox.checked
+      }
+    })
+    message.style.display = elmntChecked ? 'none' : ''
+  }
+}
+</script>
+</body>
+</html>
